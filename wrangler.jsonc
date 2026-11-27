@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lembar-cbt",
+  // Akun Cloudflare dipilih otomatis saat `wrangler login`.
+  "main": "src/index.tsx",
+  "compatibility_date": "2026-11-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/exam/*", "/teacher/*", "/admin/*", "/student/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lembar-cbt",
+      // Ganti dengan id D1 milik Anda: npx wrangler d1 create lembar-cbt
+      "database_id": "8117ea99-90db-43e1-9e6a-338b05bd1f10",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

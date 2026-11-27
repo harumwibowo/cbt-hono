@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.wrangler/
+.chrome-*/
+review-shots/
+dev.log
+dev.out.log
+dev.err.log
+*.local
+.dev.vars
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+.DS_Store
+Thumbs.db
